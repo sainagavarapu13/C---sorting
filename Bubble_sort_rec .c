@@ -2,7 +2,7 @@
 int bubble( int a[],int x,int i,int j){
 	// base
 	if(i>=x) return;
-	if( j>=x-1) return;
+	if( j>=x-1) return; 
 	if( j< x-1 && a[j]>a[j+1]){
 		int temp = a[j+1];
 		a[j+1]=a[j];
